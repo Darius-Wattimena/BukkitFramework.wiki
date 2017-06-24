@@ -1,4 +1,15 @@
 # Setup Database, Dao's and Entities.
+## What can the Database and Dao do?
+Database:
+* Can create the database table for the given entity.
+
+Dao:
+* Execute query's
+* Find
+* Save
+* Delete
+
+## Setup
 First add the needed annotations to the entity and extend the BaseEntity.
 A simple entity should look like this:
 
