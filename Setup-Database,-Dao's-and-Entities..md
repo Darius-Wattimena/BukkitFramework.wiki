@@ -37,8 +37,8 @@ A simple entity should look like this:
 
 Once you're done with all the entities create the database and dao's.
 A basic Database should look like this:
-	public class TestDatabase {
 
+	public class TestDatabase {
 		public TestDatabase() throws Exception {
 			Resource resource = new Resource();
 			resource.setDatabase("DatabaseName");
