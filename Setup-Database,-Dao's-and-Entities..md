@@ -1,4 +1,4 @@
-# Setup Database Dao's, and Entities.
+# Setup Database, Dao's and Entities.
 First add the needed annotations to the entity and extend the BaseEntity.
 A simple entity should look like this:
 
